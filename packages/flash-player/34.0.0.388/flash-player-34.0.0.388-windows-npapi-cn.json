@@ -1,0 +1,13 @@
+{
+	"name": "flash-player-34.0.0.388-windows-npapi-cn",
+	"file": "install_flash_player_cn.exe",
+	"size": 11915176,
+	"sha256tree": "f2c0c65f2c8734a15ca87aa24911b02e26e00d214b697fa1d10a9317dd2d70d1",
+	"sha256": "e69905495157577c2f74ce9acb629ea51b8bceaf37fde2c87da363c99e678758",
+	"sha1": "acc1c82962fb6cd9f9631632197b9f0d60aebc85",
+	"md5": "081aa88d6e599e8d7a0cada82edf399f",
+	"source": "https://archive.org/download/flash-player-34.0.0.388-20261209/e69905495157577c2f74ce9acb629ea51b8bceaf37fde2c87da363c99e678758/install_flash_player_cn.exe",
+	"metadata": {
+		"date": "2026-12-08"
+	}
+}

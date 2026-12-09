@@ -1,0 +1,13 @@
+{
+	"name": "flash-player-34.0.0.388-windows-npapi-debug-cn",
+	"file": "install_flash_player_debug_cn.exe",
+	"size": 11634600,
+	"sha256tree": "d1fbf1b4a2b0b4560ce21ee4118630d0f508722249d698c63cad364674734cba",
+	"sha256": "18b73f0b3a3fe32ae04fd61e1ff1bf1c325182c9f3b6a1fc2c3030e52d958d4c",
+	"sha1": "dffce49c8c191789095d76720306fa676a0e5730",
+	"md5": "a02f5fdab5282768761daf356c135f57",
+	"source": "https://archive.org/download/flash-player-34.0.0.388-20261209/18b73f0b3a3fe32ae04fd61e1ff1bf1c325182c9f3b6a1fc2c3030e52d958d4c/install_flash_player_debug_cn.exe",
+	"metadata": {
+		"date": "2026-12-08"
+	}
+}
