@@ -1,0 +1,10 @@
+{
+	"name": "air-runtime-51.5.1.3-windows",
+	"file": "AdobeAIR.exe",
+	"size": 6268200,
+	"sha256tree": "dd51c522ded84dd27ef61017bc386729b7bab491adca6a672695761b95bd109d",
+	"sha256": "97486d2bfc61d6b366fa89656c79eed8efebe31ade14d77d86c0dab0cc0b85a6",
+	"sha1": "b1a98207dce17cbcb495ee8bdbea9d67cb985e1c",
+	"md5": "264b50ec0efa76d3b287aca93dc74980",
+	"source": "https://archive.org/download/air-runtime-51.5.1.3-20261216/97486d2bfc61d6b366fa89656c79eed8efebe31ade14d77d86c0dab0cc0b85a6/AdobeAIR.exe"
+}
